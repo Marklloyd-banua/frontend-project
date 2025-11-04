@@ -1,0 +1,70 @@
+:root {
+    --bg:#0f1720;--card:#0b1220;--muted:#9aa4b2;
+    --accent:#7c5cff;--good:#10b981;
+  }
+  
+  body {
+    font-family: Inter, system-ui, sans-serif;
+    margin: 0;
+    background: linear-gradient(180deg, #071025 0%, #07182a 100%);
+    color: #e6eef8;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  header { display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+  h1 { font-size:18px; margin:0; }
+  .logo { width:48px; height:48px; border-radius:10px; background:linear-gradient(135deg,var(--accent),#33d7ff); }
+  
+  .grid { display:grid; grid-template-columns:340px 1fr; gap:18px; }
+  .card {
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.015));
+    padding:14px; border-radius:10px;
+    box-shadow:0 6px 20px rgba(2,6,23,0.6);
+    border:1px solid rgba(255,255,255,0.03);
+  }
+  
+  label { display:block; font-size:12px; color:var(--muted); margin-bottom:6px; }
+  input, select, button { font-family:inherit; }
+  input[type=text], input[type=number] {
+    width:100%; padding:8px; border-radius:8px;
+    border:1px solid rgba(255,255,255,0.04);
+    background:transparent; color:inherit; box-sizing:border-box;
+  }
+  
+  button {
+    padding:8px 10px; border-radius:8px; border:0;
+    background:var(--accent); color:white; cursor:pointer;
+  }
+  button.ghost { background:transparent; border:1px solid rgba(255,255,255,0.06); }
+  button.danger { background:#ff4d4f; color:white; }
+  
+  .muted { color:var(--muted); font-size:13px; }
+  .small { font-size:13px; }
+  .section { margin-bottom:12px; }
+  
+  .controls { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+  .wallet-top { display:flex; justify-content:space-between; align-items:center; }
+  .wallet-actions { display:flex; flex-direction:column; gap:6px; }
+  .tag { background:rgba(255,255,255,0.03); padding:6px 8px; border-radius:999px;
+    border:1px solid rgba(255,255,255,0.02); font-size:13px; }
+  .addr { font-family:monospace; font-size:13px; word-break:break-all; }
+  .balance { font-weight:600; color:var(--good); }
+  
+  .chain, .mempool {
+    max-height:52vh; overflow:auto; padding:6px; border-radius:8px;
+    border:1px solid rgba(255,255,255,0.02);
+  }
+  
+  .block {
+    background:rgba(255,255,255,0.018); padding:8px; border-radius:8px;
+    margin-bottom:8px; border:1px solid rgba(255,255,255,0.02);
+  }
+  .tx {
+    background:rgba(255,255,255,0.01); padding:6px; border-radius:6px;
+    margin:6px 0; border:1px dashed rgba(255,255,255,0.02);
+  }
+  .row { display:flex; gap:8px; align-items:center; }
+  footer { margin-top:16px; color:var(--muted); font-size:13px; }
+  
